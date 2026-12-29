@@ -1,0 +1,51 @@
+:root {
+  --bg: #e8eef2;
+  --card: #ffffff;
+  --ink: #142a3a;
+  --accent: #0b6e69;
+  --line: #9fb1bd;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+main {
+  width: 100%;
+  max-width: 24rem;
+  padding: 2rem;
+  background: var(--card);
+  border-top: 6px solid var(--accent);
+}
+h1 { margin-top: 0; font-size: 1.5rem; line-height: 1.25; }
+nav { display: flex; margin-bottom: 1.25rem; }
+form { display: grid; gap: 0.9rem; }
+label { display: grid; gap: 0.3rem; font-weight: 600; }
+input, button {
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+button {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: wait; }
+nav button { flex: 1; border-radius: 0; }
+nav button[aria-pressed="false"] { background: transparent; color: var(--accent); }
+input:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+#dashboard button { margin-right: 0.5rem; }
+#users { padding-left: 1.2rem; overflow-wrap: anywhere; }
+#message { min-height: 1.5em; margin-bottom: 0; }
+#message.error { color: #a3232c; }
