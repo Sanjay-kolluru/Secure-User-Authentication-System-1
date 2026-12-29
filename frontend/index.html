@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure User Authentication System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Secure User Authentication System</h1>
+
+    <section id="auth">
+      <nav>
+        <button type="button" id="tab-login" aria-pressed="true">Log in</button>
+        <button type="button" id="tab-register" aria-pressed="false">Register</button>
+      </nav>
+
+      <form id="login-form">
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit">Log in</button>
+      </form>
+
+      <form id="register-form" hidden>
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Password <input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+        <small>At least 8 characters, with a letter, a number and a symbol.</small>
+        <label>Confirm password <input name="confirm" type="password" autocomplete="new-password" required></label>
+        <button type="submit">Create account</button>
+      </form>
+    </section>
+
+    <section id="dashboard" hidden>
+      <h2 id="welcome"></h2>
+      <p id="details"></p>
+      <button type="button" id="admin-btn" hidden>Show all users</button>
+      <ul id="users"></ul>
+      <button type="button" id="logout">Log out</button>
+    </section>
+
+    <p id="message" role="status"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
